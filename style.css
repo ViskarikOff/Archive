@@ -39,6 +39,21 @@ main {
   background-repeat: no-repeat;
 }
 
+.about,
+.about p {
+  color: #ffffff;
+  text-shadow:
+    -1px -1px 0 #000000,
+     0px -1px 0 #000000,
+     1px -1px 0 #000000,
+    -1px  0px 0 #000000,
+     1px  0px 0 #000000,
+    -1px  1px 0 #000000,
+     0px  1px 0 #000000,
+     1px  1px 0 #000000;
+}
+
+
 footer {
   background-color: #000000;
   padding: 1rem 2rem;
