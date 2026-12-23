@@ -51,7 +51,7 @@ footer {
 
 .footer-primary img {
   display: block;
-  height: 24px;
+  height: 36px;
   object-fit: contain;
 }
 
@@ -64,8 +64,8 @@ footer {
 
 .footer-row img {
   display: block;
-  width: 24px;
-  height: 24px;
+  width: 36px;
+  height: 36px;
   object-fit: contain;
 }
 
